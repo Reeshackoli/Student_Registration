@@ -1,0 +1,279 @@
+/* Student Details Page Styling */
+.student-details-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  animation: fadeIn 0.5s ease-in;
+}
+
+.loading-container,
+.error-container {
+  text-align: center;
+  padding: 80px 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.loading-container .spinner-border {
+  width: 3rem;
+  height: 3rem;
+  margin-bottom: 20px;
+}
+
+.loading-container p,
+.error-container h3 {
+  color: #666;
+  font-size: 1.2rem;
+  margin-top: 20px;
+}
+
+/* Details Card */
+.details-card {
+  background: white;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card-header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 3px solid #667eea;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card-header-section h2 {
+  color: #667eea;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.card-header-section p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.header-right .btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* Details View */
+.details-view {
+  padding: 20px 0;
+}
+
+.detail-item {
+  margin-bottom: 30px;
+}
+
+.detail-item label {
+  font-weight: 600;
+  color: #666;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.detail-value {
+  font-size: 1.1rem;
+  color: #333;
+  font-weight: 500;
+  padding: 12px 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.detail-value a {
+  color: #667eea;
+  text-decoration: none;
+}
+
+.detail-value a:hover {
+  text-decoration: underline;
+}
+
+/* Badges */
+.id-badge {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.year-badge {
+  background: #28a745;
+  color: white;
+  padding: 6px 18px;
+  border-radius: 15px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+/* Action Section */
+.action-section {
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 2px solid #f0f0f0;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.action-section .btn {
+  padding: 12px 30px;
+  font-weight: 600;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.action-section .btn-warning {
+  background: #ffc107;
+  border: none;
+  color: #000;
+}
+
+.action-section .btn-warning:hover {
+  background: #e0a800;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255, 193, 7, 0.4);
+}
+
+.action-section .btn-danger {
+  background: #dc3545;
+  border: none;
+}
+
+.action-section .btn-danger:hover {
+  background: #c82333;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(220, 53, 69, 0.4);
+}
+
+.action-section .btn-success {
+  background: #28a745;
+  border: none;
+}
+
+.action-section .btn-success:hover {
+  background: #218838;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(40, 167, 69, 0.4);
+}
+
+.action-section .btn-secondary {
+  background: #6c757d;
+  border: none;
+}
+
+.action-section .btn-secondary:hover {
+  background: #5a6268;
+  transform: translateY(-3px);
+}
+
+/* Edit Form */
+.details-edit {
+  padding: 20px 0;
+}
+
+.details-edit .form-group {
+  margin-bottom: 25px;
+}
+
+.details-edit .form-group label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.details-edit .form-control {
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 12px 15px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.details-edit .form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.3rem rgba(102, 126, 234, 0.15);
+  outline: none;
+}
+
+.details-edit .form-control:disabled {
+  background-color: #e9ecef;
+  cursor: not-allowed;
+}
+
+.details-edit .form-text {
+  color: #999;
+  font-size: 0.85rem;
+  margin-top: 5px;
+  display: block;
+}
+
+/* Alert Messages */
+.alert {
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin-bottom: 25px;
+  font-weight: 500;
+  border: none;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .details-card {
+    padding: 25px;
+  }
+
+  .card-header-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-right {
+    width: 100%;
+  }
+
+  .header-right .btn {
+    width: 100%;
+  }
+
+  .action-section {
+    flex-direction: column;
+  }
+
+  .action-section .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
